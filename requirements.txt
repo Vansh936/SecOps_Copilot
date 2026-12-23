@@ -1,0 +1,9 @@
+pandas
+psycopg[binary]
+sentence-transformers
+fastapi
+uvicorn
+langgraph
+langchain-core
+python-dotenv
+langchain-groq

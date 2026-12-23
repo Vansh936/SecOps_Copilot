@@ -1,0 +1,17 @@
+services:
+  postgres:
+    image: pgvector/pgvector:0.8.7-pg17
+    container_name: secops-pg
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: secops
+      POSTGRES_PASSWORD: secops_password
+      POSTGRES_DB: secops_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+
+volumes:
+  pgdata:

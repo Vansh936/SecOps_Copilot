@@ -1,0 +1,34 @@
+# Secrets & environment variables
+.env
+.env.*
+!.env.example
+
+# Raw datasets (UNSW-NB15 CSVs & MITRE ATT&CK JSON)
+Data/
+data/
+
+# Python virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local database data & logs
+pgdata/
+*.log
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
